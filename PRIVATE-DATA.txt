@@ -1,0 +1,7 @@
+Add these lines to your existing .gitignore BEFORE git add:
+private_data/
+.venv/
+__pycache__/
+attendence.csv
+*.whl
+Do not commit biometric data or personal attendance records. Local database is not encrypted. Cloud demo stores session-only data and uses photo capture, not continuous video or audio. Existing session data is not migrated.

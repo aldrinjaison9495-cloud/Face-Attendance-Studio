@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+private_data/
+images/
+*.csv
+*.sqlite3
+*.db
+*.whl
+.env
+.streamlit/secrets.toml
